@@ -107,7 +107,7 @@ const reset = () => {
 // end quiz and declare result step4
 const endQuiz = () => {
     document.getElementById("box").innerHTML=`
-    <h3>Thank you for palying the quiz</h3>
+    <h3>Thank you for playing the quiz</h3>
     <h2>${right} / ${total} are correct </h2>
     
     `
